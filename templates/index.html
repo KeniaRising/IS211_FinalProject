@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="welcome">
+    <h2>Welcome to Kenia &amp; Co.</h2>
+
+    <p>Motherhood, fashion, culture, and everyday life.</p>
+
+    <p>
+        A personal space celebrating life with my son,
+        our Hispanic heritage, and the little moments
+        that make life meaningful.
+    </p>
+</section>
+
+<section class="blog-posts">
+    <h2>The Journal</h2>
+
+    {% for post in posts %}
+        <article class="post">
+            <h3>{{ post.title }}</h3>
+            <p>By {{ post.author }} | {{ post.published_date }}</p>
+            <div>{{ post.content }}</div>
+        </article>
+    {% else %}
+        <p>No blog posts yet. Stay tuned!</p>
+    {% endfor %}
+
+</section>
+
+{% endblock %}

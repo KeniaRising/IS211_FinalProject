@@ -1,0 +1,232 @@
+/* Kenia & Co. - Blog Design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #faf6f0;
+    color: #593d32;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+/* Header */
+
+header {
+    background-color: #eeddd3;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 3px solid #b69a65;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 56px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+header p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #593d32;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #e5c99b;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #593d32;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #593d32;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid #e8d9cf;
+}
+
+article {
+    background-color: #faf6f0;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 4px solid #b69a65;
+    border-radius: 5px;
+}
+
+a {
+    color: #795548;
+}
+
+/* Forms */
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #d9b8a8;
+    border-radius: 5px;
+    background-color: #faf6f0;
+    color: #593d32;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #b69a65;
+}
+
+/* Buttons */
+
+button {
+    background-color: #593d32;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #795548;
+}
+
+/* Administrator Dashboard */
+
+.dashboard {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #593d32;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e8d9cf;
+}
+
+tr:nth-child(even) {
+    background-color: #faf6f0;
+}
+
+td a {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+td form {
+    margin: 0;
+}
+
+td button {
+    background-color: #9b4848;
+    padding: 8px 14px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #593d32;
+    color: #faf6f0;
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid #b69a65;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 38px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 11px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="add-post">
+    <h2>Create a New Blog Post</h2>
+    <p>Share a new story with Kenia & Co.</p>
+
+    <form method="POST" action="/add_post">
+
+        <label for="title">Post Title</label>
+        <input type="text" id="title"
+               name="title" required>
+
+        <label for="author">Author</label>
+        <input type="text" id="author"
+               name="author" value="Kenia" required>
+
+        <label for="content">Blog Content</label>
+        <textarea id="content" name="content"
+                  rows="10" required></textarea>
+
+        <button type="submit">Publish Post</button>
+
+    </form>
+
+    <a href="/dashboard">Back to Dashboard</a>
+</section>
+
+{% endblock %}
+
